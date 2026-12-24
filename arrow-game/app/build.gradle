@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.nebula.arrowsurge'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.nebula.arrowsurge"
+        minSdk 23
+        targetSdk 34
+        versionCode 2
+        versionName "2.0.0"
+    }
+
+    buildTypes {
+        debug {
+            // debug builds only for now — no release signingConfigs per spec
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+// Engine sources are pure Java (zero android.* imports) and live in the main
+// source set so both the app and JVM unit tests compile them. The LevelGen
+// build-time tool lives under src/test/java/com/nebula/arrowsurge/tools and is
+// exposed via the JavaExec task below.
+tasks.register('generateLevels', JavaExec) {
+    group = 'levels'
+    description = 'Regenerates assets/levels/zone1..5.json deterministically from seeds'
+    dependsOn 'compileDebugUnitTestJavaWithJavac'
+    def engineClasses = layout.buildDirectory.dir('intermediates/javac/debug/classes')
+    def toolClasses = layout.buildDirectory.dir('intermediates/javac/debugUnitTest/classes')
+    classpath = files(engineClasses, toolClasses)
+    mainClass = 'com.nebula.arrowsurge.tools.LevelGen'
+    args = [projectDir.absolutePath + '/src/main/assets/levels']
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}

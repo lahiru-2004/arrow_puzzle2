@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arrow Surge</string>
+    <string name="play">Play</string>
+    <string name="daily">Daily</string>
+    <string name="settings">Settings</string>
+    <string name="undo">Undo</string>
+    <string name="hint">Hint</string>
+    <string name="restart">Restart</string>
+    <string name="home">Home</string>
+    <string name="next">Next</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="sound">Sound</string>
+    <string name="haptics">Haptics</string>
+    <string name="deadlock_title">Stuck!</string>
+    <string name="deadlock_body">No moves left from here. Undo your last tap or shuffle the remaining arrows — both are free.</string>
+    <string name="level_n">Level %1$d</string>
+    <string name="taps_par">%1$d / %2$d taps</string>
+    <string name="zone_n">Zone %1$d</string>
+    <string name="coins_fmt">%1$d coins</string>
+    <string name="streak_fmt">%1$d-day streak</string>
+    <string name="locked_hint">Unlocks after %1$d launches</string>
+</resources>
