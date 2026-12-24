@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colorblind-safe palette (Okabe-Ito derived). Direction is encoded by
+         SHAPE, never color alone. -->
+    <color name="bg_deep">#0F1530</color>
+    <color name="bg_panel">#1B2445</color>
+    <color name="cell_bg">#232E57</color>
+    <color name="cell_edge">#31406F</color>
+    <color name="arrow_main">#F5F7FF</color>
+    <color name="accent_cyan">#4FC3F7</color>
+    <color name="accent_orange">#F5A623</color>
+    <color name="accent_vermillion">#D55E00</color>
+    <color name="accent_blurple">#6C7CFF</color>
+    <color name="stone_fill">#5A6478</color>
+    <color name="ice_fill">#9FD8FF</color>
+    <color name="portal_a">#009E73</color>
+    <color name="portal_b">#CC79A7</color>
+    <color name="star_on">#FFC857</color>
+    <color name="star_off">#3A4668</color>
+    <color name="text_primary">#EEF1FA</color>
+    <color name="text_dim">#8B96BF</color>
+    <color name="danger_soft">#E8A33D</color>
+</resources>
